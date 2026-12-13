@@ -1,10 +1,8 @@
-/* Edit only confirmed project information. Blank values appear as "coming soon". */
+// Local looping background and confirmed button destinations.
 window.REIICAT_CONFIG = Object.freeze({
-  contract: "",
-  network: "",
-  supply: "",
-  socials: {
-    x: "",
-    telegram: ""
-  }
+  backgroundVideo: "assets/reiicat-loop.mp4",
+  links: Object.freeze({
+    buy: "",
+    x: ""
+  })
 });
